@@ -84,6 +84,8 @@ Next review: +1d / +3d / +7d / +21d
 
 - [**Lipoproteins, lipaemia and hypertriglyceridaemic pancreatitis**](notes/foundations/lipoproteins-chylomicronaemia.html) — particle optics, ApoB editing, LPL pathway, alcohol and original recall.
 
+- [**Alopecia areata — follicular immune privilege and JAK signalling**](notes/dermatology/alopecia-areata.html) — clinical discrimination, molecular pathways, UK treatment and original recall.
+
 ## Starting point
 
 **Session 001 — Cardiology: introductory cardiovascular physiology**
