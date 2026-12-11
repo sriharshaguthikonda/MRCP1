@@ -79,6 +79,9 @@ Next review: +1d / +3d / +7d / +21d
 
 - [**UV–visible absorption, conjugation and phototoxicity — molecular blueprint**](notes/foundations/uv-visible-absorption-conjugation-and-phototoxicity.md) — p-orbital alignment, π/π* electronic transitions, why extended conjugation can shift absorption into UVA, structural prediction checklist, and why photoactivation is not the same as phototoxicity. Uses amiodarone as an applied example (Cardiology, textbook PDF p. 47 / printed p. 21). Includes original self-test and research links.
 
+
+- [**Disseminated gonococcal infection vs reactive arthritis**](notes/infectious-diseases/disseminated-gonococcal-infection.html) — exam discrimination, PorB/complement evasion, clinical images, UK guidance and original recall.
+
 ## Starting point
 
 **Session 001 — Cardiology: introductory cardiovascular physiology**
