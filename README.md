@@ -73,6 +73,8 @@ Next review: +1d / +3d / +7d / +21d
 
 ## Study notes already available
 
+- [**MEN1 / Menin — protein domains and molecular mechanisms**](notes/foundations/men1-menin.html) — structural domains and nuclear localisation signals, actual PDB structures, JunD/KMT2A binding, endocrine tumour suppression, MEN4, leukaemia and inhibitor resistance; original active recall.
+
 - [**PSIP1 / LEDGF — chromatin, MEN1, KMT2A and HIV**](notes/foundations/psip1-ledgf.html) — molecular domains, menin-dependent leukaemia, DNA repair, DFS70 and current research; original self-test.
 
 - [**UV–visible absorption, conjugation and phototoxicity — molecular blueprint**](notes/foundations/uv-visible-absorption-conjugation-and-phototoxicity.md) — p-orbital alignment, π/π* electronic transitions, why extended conjugation can shift absorption into UVA, structural prediction checklist, and why photoactivation is not the same as phototoxicity. Uses amiodarone as an applied example (Cardiology, textbook PDF p. 47 / printed p. 21). Includes original self-test and research links.
