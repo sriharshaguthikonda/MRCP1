@@ -82,6 +82,8 @@ Next review: +1d / +3d / +7d / +21d
 
 - [**Disseminated gonococcal infection vs reactive arthritis**](notes/infectious-diseases/disseminated-gonococcal-infection.html) — exam discrimination, PorB/complement evasion, clinical images, UK guidance and original recall.
 
+- [**Lipoproteins, lipaemia and hypertriglyceridaemic pancreatitis**](notes/foundations/lipoproteins-chylomicronaemia.html) — particle optics, ApoB editing, LPL pathway, alcohol and original recall.
+
 ## Starting point
 
 **Session 001 — Cardiology: introductory cardiovascular physiology**
