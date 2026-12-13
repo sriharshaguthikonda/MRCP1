@@ -86,6 +86,8 @@ Next review: +1d / +3d / +7d / +21d
 
 - [**Alopecia areata — follicular immune privilege and JAK signalling**](notes/dermatology/alopecia-areata.html) — clinical discrimination, molecular pathways, UK treatment and original recall.
 
+- [**Neuroleptic malignant syndrome — dopamine blockade and hypermetabolism**](notes/neurology/neuroleptic-malignant-syndrome.html) — molecular targets, differential diagnosis, UK guidance and 2026 dantrolene outcome evidence; original recall.
+
 ## Starting point
 
 **Session 001 — Cardiology: introductory cardiovascular physiology**
