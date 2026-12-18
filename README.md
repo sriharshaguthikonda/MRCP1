@@ -90,6 +90,8 @@ Next review: +1d / +3d / +7d / +21d
 
 - [**Eosinophilic fasciitis — fascial fibrosis and eosinophil signalling**](notes/rheumatology/eosinophilic-fasciitis.html) — clinical signs, molecular hypotheses, differential diagnosis, biopsy and active recall.
 
+- [**Protein C deficiency — molecular mechanism and functional assay**](notes/haematology/protein-c-deficiency.html) — Protac, chromogenic and clot-based assays, PROC, type IIb pitfalls, UK guidance and original recall.
+
 ## Starting point
 
 **Session 001 — Cardiology: introductory cardiovascular physiology**
