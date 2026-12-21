@@ -92,6 +92,8 @@ Next review: +1d / +3d / +7d / +21d
 
 - [**Protein C deficiency — molecular mechanism and functional assay**](notes/haematology/protein-c-deficiency.html) — Protac, chromogenic and clot-based assays, PROC, type IIb pitfalls, UK guidance and original recall.
 
+- [**Graves’ ophthalmopathy — molecular signalling and dysthyroid optic neuropathy**](notes/endocrinology/thyroid-eye-disease.html) — TSHR–IGF1R crosstalk, orbital fibroblasts, hyaluronan, optic nerve injury, protein databases and active recall.
+
 ## Starting point
 
 **Session 001 — Cardiology: introductory cardiovascular physiology**
