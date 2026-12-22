@@ -96,6 +96,8 @@ Next review: +1d / +3d / +7d / +21d
 
 - [**Mixed acid–base disorders — compensation and mechanisms**](notes/foundations/acid-base-disorders.html) — Winter's formula, respiratory compensation, renal transport proteins and active recall.
 
+- [**Clostridioides difficile — antibiotic risk, bile acids and toxins**](notes/infectious-diseases/clostridioides-difficile.html) — GyrA resistance, colonisation resistance, toxin-mediated Rho GTPase inhibition, UK management and active recall.
+
 ## Starting point
 
 **Session 001 — Cardiology: introductory cardiovascular physiology**
