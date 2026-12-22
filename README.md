@@ -94,6 +94,8 @@ Next review: +1d / +3d / +7d / +21d
 
 - [**Graves’ ophthalmopathy — molecular signalling and dysthyroid optic neuropathy**](notes/endocrinology/thyroid-eye-disease.html) — TSHR–IGF1R crosstalk, orbital fibroblasts, hyaluronan, optic nerve injury, protein databases and active recall.
 
+- [**Mixed acid–base disorders — compensation and mechanisms**](notes/foundations/acid-base-disorders.html) — Winter's formula, respiratory compensation, renal transport proteins and active recall.
+
 ## Starting point
 
 **Session 001 — Cardiology: introductory cardiovascular physiology**
