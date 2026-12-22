@@ -100,6 +100,8 @@ Next review: +1d / +3d / +7d / +21d
 
 - [**Acromegaly — GH suppression and GH–IGF-1 signalling**](notes/endocrinology/acromegaly.html) — traditional OGTT versus current IGF-1 criteria, GNAS, somatostatin and paradoxical GIPR response; active recall.
 
+- [**Enteric hyperoxaluria — Crohn’s disease, bowel resection and renal stones**](notes/nephrology/enteric-hyperoxaluria.html) — fat malabsorption, oxalate transport, stone discrimination, prevention and active recall.
+
 ## Starting point
 
 **Session 001 — Cardiology: introductory cardiovascular physiology**
