@@ -102,6 +102,8 @@ Next review: +1d / +3d / +7d / +21d
 
 - [**Enteric hyperoxaluria — Crohn’s disease, bowel resection and renal stones**](notes/nephrology/enteric-hyperoxaluria.html) — fat malabsorption, oxalate transport, stone discrimination, prevention and active recall.
 
+- [**Partially treated bacterial meningitis — CSF patterns and molecular mechanisms**](notes/infectious-diseases/partially-treated-bacterial-meningitis.html) — antibiotic pretreatment evidence, innate immunity, hypoglycorrhachia, PCR and UK emergency management; active recall.
+
 ## Starting point
 
 **Session 001 — Cardiology: introductory cardiovascular physiology**
