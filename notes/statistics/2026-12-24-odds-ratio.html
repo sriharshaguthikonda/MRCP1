@@ -54,6 +54,6 @@
 <p><small>Source basis: original worked examples and algebra from the 24 December 2026 MRCP1 study discussion, with methodological qualifications. No paid question-bank or textbook text reproduced. No specific textbook page or chat permalink supplied.</small></p>
 </main><script>
 const f=document.getElementById('fraction');
-function update(){const q=Number(f.value)/100,b=80*q,d=90*q;document.getElementById('pct').textContent=f.value+'%';document.getElementById('b').textContent=b;document.getElementById('d').textContent=d;document.getElementById('rr').textContent=((20/(20+b))/(10/(10+d))).toFixed(2);document.getElementById('or').textContent=((20/b)/(10/d)).toFixed(2);document.getElementById('status').textContent=q===1?'Full population: valid RR':'Distorted by sampling';}
+function update(){const q=Number(f.value)/100,b=Math.round(80*q),d=Math.round(90*q);document.getElementById('pct').textContent=f.value+'%';document.getElementById('b').textContent=b;document.getElementById('d').textContent=d;document.getElementById('rr').textContent=((20/(20+b))/(10/(10+d))).toFixed(2);document.getElementById('or').textContent=((20/b)/(10/d)).toFixed(2);document.getElementById('status').textContent=q===1?'Full population: valid RR':'Distorted by sampling';}
 f.addEventListener('input',update);update();
 </script></body></html>
