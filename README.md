@@ -104,6 +104,8 @@ Next review: +1d / +3d / +7d / +21d
 
 - [**Partially treated bacterial meningitis — CSF patterns and molecular mechanisms**](notes/infectious-diseases/partially-treated-bacterial-meningitis.html) — antibiotic pretreatment evidence, innate immunity, hypoglycorrhachia, PCR and UK emergency management; active recall.
 
+- [**Odds ratio versus relative risk — why odds ratios exist**](notes/statistics/2026-12-24-odds-ratio.html) — plain-English odds, smoking/cancer examples, the case–control sampling cancellation, interactive sampling slider and original recall questions.
+
 ## Starting point
 
 **Session 001 — Cardiology: introductory cardiovascular physiology**
