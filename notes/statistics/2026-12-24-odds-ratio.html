@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MRCP1 — Why odds ratios exist</title>
+<style>
+:root{color-scheme:light dark;--exposure:#b7791f;--noexposure:#39866c}body{font:1.06rem/1.65 system-ui,sans-serif;max-width:850px;margin:2rem auto;padding:0 1rem}h1,h2,h3{line-height:1.25}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:.55rem;text-align:left;border-bottom:1px solid #8886}caption{text-align:left;font-weight:600;margin:.5rem 0}.panel{border:1px solid #8887;border-radius:12px;padding:1rem;margin:1rem 0}.bar{display:flex;border-radius:6px;overflow:hidden;min-height:2.3rem;color:white;font-weight:600}.bar span{display:flex;align-items:center;justify-content:center}.smoker{background:var(--exposure)}.nonsmoker{background:var(--noexposure)}.formula{font:1.08rem/1.7 ui-monospace,monospace;overflow-wrap:anywhere}.results{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.results output{font-size:1.8rem;font-weight:700;display:block}input[type=range]{width:100%}details{margin:.7rem 0}summary{cursor:pointer}small{opacity:.85}a{overflow-wrap:anywhere}
+</style></head>
+<body><main>
+<h1>Why odds ratios exist</h1>
+<p>24 December 2026 · Epidemiology and evidence-based medicine · EXAM · Original study discussion: meaning of odds, relative risk, and why case–control sampling needs odds ratios.</p>
+<nav><a href="../../README.md">MRCP1 index</a> · <a href="../../statistics-revision-strategy.html">Statistics revision strategy</a> · <a href="2026-12-04-number-needed-to-treat.html">Number needed to treat and risk measures</a></nav>
+<h2>1. What does “odds” actually mean?</h2>
+<p>Odds compare an event with its alternative, rather than with the entire group. If 80 of 100 people smoke, the probability of smoking is 80/100 = 0.8 (80%). The odds are 80/20 = 4:1: <strong>four smokers for every non-smoker.</strong></p>
+<p class="formula">Probability = events / all people<br>Odds = events / non-events = p / (1 − p)<br>Probability = odds / (1 + odds)</p>
+<p>Odds of 1 mean a probability of 50%, not 100%. Odds can exceed 1; probabilities cannot. For a rare event, the number of non-events is close to the total number, so odds and probability are close.</p>
+<h2>2. Relative risk (RR): the question we actually want to ask</h2>
+<p>How many times greater is the risk of developing cancer in smokers than in non-smokers over the same period? Consider an invented cohort with complete follow-up, not actual lung cancer incidence data.</p>
+<table><caption>Illustrative source population</caption><thead><tr><th>Exposure</th><th>Cancer</th><th>No cancer</th><th>Total</th></tr></thead><tbody><tr><th>Smokers</th><td>20</td><td>80</td><td>100</td></tr><tr><th>Non-smokers</th><td>10</td><td>90</td><td>100</td></tr></tbody></table>
+<p class="formula">RR = (20/100) / (10/100) = 2<br>OR = (20/80) / (10/90) = 2.25</p>
+<p>Twice the risk is not the same as 2.25 times the odds. RR is more directly interpretable when the actual event risks are known.</p>
+<h2>3. Case–control studies: why we need the odds ratio (OR)</h2>
+<p>Instead of following a large group until cancer develops, recruit people who already have cancer (cases) and people without cancer (controls), then ask about past smoking. The study can choose the number of cases and controls. It therefore cannot directly recover population risks from the sampled proportions unless extra information about sampling is available.</p>
+<div class="panel">
+<h3>Illustrative case–control sample (a separate example)</h3>
+<p><strong>100 cases with cancer</strong></p><div class="bar" role="img" aria-label="80 smokers and 20 non-smokers"><span class="smoker" style="width:80%">80 smokers</span><span class="nonsmoker" style="width:20%">20</span></div>
+<p>Odds of smoking = 80/20 = 4.</p>
+<p><strong>100 controls without cancer</strong></p><div class="bar" role="img" aria-label="40 smokers and 60 non-smokers"><span class="smoker" style="width:40%">40 smokers</span><span class="nonsmoker" style="width:60%">60 non-smokers</span></div>
+<p>Odds of smoking = 40/60 = 2/3.</p>
+<p class="formula">OR = (80/20) / (40/60) = 6</p>
+</div>
+<p><strong>Interpretation:</strong> the odds of past smoking among cancer cases are six times the odds among controls. This is not a statement that smokers are six times as likely to get cancer. The incorrect mixed expression (80/100)/(40/60) divides a probability by odds. Comparing 80/100 with 40/100 gives a ratio of exposure probabilities (2), not the disease RR or the OR.</p>
+<table><caption>Same data, rearranged</caption><thead><tr><th></th><th>Cancer</th><th>No cancer</th></tr></thead><tbody><tr><th>Smokers</th><td>80 (a)</td><td>40 (b)</td></tr><tr><th>Non-smokers</th><td>20 (c)</td><td>60 (d)</td></tr></tbody></table>
+<p class="formula">Exposure OR = (a/c)/(b/d) = ad/bc<br>Disease OR = (a/b)/(c/d) = ad/bc</p>
+<p>Both give 6: exchanging the roles of exposure and outcome preserves the OR. Reversing only one reference category gives its reciprocal. Under appropriate sampling from the source population, this symmetry lets us estimate the population disease odds ratio by comparing exposure odds among cases and controls.</p>
+<h2>4. The real reason: the sampling factors cancel</h2>
+<p>Return to the original cohort (20, 80, 10, 90). Keep all cases, but select only a fraction of cancer-free people equally across exposure groups. Use the control below to change that fraction. Counts are idealised proportional or expected counts; actual random samples fluctuate.</p>
+<div class="panel"><label for="fraction">Proportion of cancer-free people sampled: <strong id="pct">10%</strong></label><input type="range" id="fraction" min="10" max="100" step="10" value="10">
+<table><thead><tr><th></th><th>Cancer</th><th>No cancer</th></tr></thead><tbody><tr><th>Smokers</th><td>20</td><td id="b">8</td></tr><tr><th>Non-smokers</th><td>10</td><td id="d">9</td></tr></tbody></table>
+<div class="results" aria-live="polite"><div>Naïve sample RR<output id="rr">1.36</output><small id="status">Distorted by sampling</small></div><div>Sample OR<output id="or">2.25</output><small>Unchanged in proportional sampling</small></div></div></div>
+<p>With 10% of controls, OR = (20/8)/(10/9) = 2.25, the same as in the full cohort. But the naïve sample RR = (20/28)/(10/19) ≈ 1.36, not 2.</p>
+<p class="formula">Let cases be sampled at fraction k, controls at fraction f.<br>Sample OR = (ka/fb)/(kc/fd) = ad/bc.</p>
+<p>The same multiplier k/f appears in both odds and cancels. It cannot cancel inside the sums of the risk denominators. <strong>We lose absolute risk but retain the odds ratio.</strong> This holds algebraically for proportional sampling; actual estimates have sampling error. Selection must not depend on exposure within outcome strata (or must be appropriately accounted for). Control selection, confounding, recall bias and other design issues still matter. An OR alone does not establish causation.</p>
+<h2>5. Rare outcomes and logistic regression</h2>
+<p>For risk p₀ in the unexposed and p₁ in the exposed, RR = p₁/p₀ and OR = RR × (1 − p₀)/(1 − p₁). When both risks are small, OR ≈ RR. If the outcome is common and RR &gt; 1, OR is farther above 1; for protective associations it is farther below 1. Some case–control sampling schemes, such as incidence-density sampling, instead estimate an incidence rate ratio without requiring a rare outcome assumption.</p>
+<p>Logistic regression models log-odds: log[p/(1 − p)] = β₀ + β₁x + … . Exponentiating a coefficient gives an odds ratio conditional on the model covariates. Do not read it automatically as a risk ratio.</p>
+<h2>6. MRCP (UK) Part 1 recall</h2>
+<table><thead><tr><th>Design or measure</th><th>Typical interpretation</th></tr></thead><tbody><tr><td>Cohort / randomised controlled trial (RCT)</td><td>RR, absolute risk reduction (ARR), number needed to treat (NNT), or OR as appropriate</td></tr><tr><td>Usual cumulative case–control design</td><td>OR; direct population risk not recoverable from sample proportions alone</td></tr><tr><td>Logistic regression</td><td>OR</td></tr><tr><td>Cox regression</td><td>Hazard ratio (HR), not a cumulative risk ratio</td></tr></tbody></table>
+<p>OR = 1: equal odds. OR &gt; 1: higher odds. OR &lt; 1: lower odds. A two-sided 95% confidence interval containing 1 does not exclude the null at the corresponding conventional 5% level.</p>
+<details><summary>80 of 100 people smoke. What are the probability and odds?</summary><p>Probability 80%; odds 80/20 = 4:1.</p></details>
+<details><summary>80 smokers among 100 cases; 40 among 100 controls. Calculate the OR.</summary><p>(80/20)/(40/60) = 6. Using 80/100 in the numerator would mix probability with odds.</p></details>
+<details><summary>Why not calculate RR by dividing the sampled cancer risks?</summary><p>Because the researcher chose the number of cases and controls. The resulting risk denominators are not the true population denominators.</p></details>
+<details><summary>When do OR and RR become similar?</summary><p>When disease risk is low in both exposure groups. OR and RR are not generally interchangeable.</p></details>
+<details><summary>If the odds of disease are 3:1, what is the probability?</summary><p>3/(3+1) = 75%, not 300%.</p></details>
+<p><small>Source basis: original worked examples and algebra from the 24 December 2026 MRCP1 study discussion, with methodological qualifications. No paid question-bank or textbook text reproduced. No specific textbook page or chat permalink supplied.</small></p>
+</main><script>
+const f=document.getElementById('fraction');
+function update(){const q=Number(f.value)/100,b=80*q,d=90*q;document.getElementById('pct').textContent=f.value+'%';document.getElementById('b').textContent=b;document.getElementById('d').textContent=d;document.getElementById('rr').textContent=((20/(20+b))/(10/(10+d))).toFixed(2);document.getElementById('or').textContent=((20/b)/(10/d)).toFixed(2);document.getElementById('status').textContent=q===1?'Full population: valid RR':'Distorted by sampling';}
+f.addEventListener('input',update);update();
+</script></body></html>
