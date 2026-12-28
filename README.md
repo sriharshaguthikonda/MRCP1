@@ -106,6 +106,8 @@ Next review: +1d / +3d / +7d / +21d
 
 - [**Odds ratio versus relative risk — why odds ratios exist**](notes/statistics/2026-12-24-odds-ratio.html) — plain-English odds, smoking/cancer examples, the case–control sampling cancellation, interactive sampling slider and original recall questions.
 
+- [**Hepatic venous pressure and portal hypertension**](notes/gastroenterology/hepatic-venous-pressure.html) — wedged versus free pressure, obstruction site, pressure gradient, cirrhosis and active recall.
+
 ## Starting point
 
 **Session 001 — Cardiology: introductory cardiovascular physiology**
