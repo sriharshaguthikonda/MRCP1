@@ -73,6 +73,8 @@ Next review: +1d / +3d / +7d / +21d
 
 ## Study notes already available
 
+- [**APOE — apolipoprotein E, lipid transport and Alzheimer’s disease**](notes/neurology/apoe.html) — gene and protein structure, isoform genetics, lipid trafficking, amyloid, tau, protective variants, therapeutic research and active recall.
+
 - [**PSEN1 / Presenilin 1 — γ-secretase, neurodevelopment and Alzheimer’s disease**](notes/neurology/psen1-presenilin.html) — catalytic structure, APP processivity, competing disease models, knockout interpretation and active recall.
 
 - [**MEN1 / Menin — protein domains and molecular mechanisms**](notes/foundations/men1-menin.html) — structural domains and nuclear localisation signals, actual PDB structures, JunD/KMT2A binding, endocrine tumour suppression, MEN4, leukaemia and inhibitor resistance; original active recall.
