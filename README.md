@@ -73,6 +73,8 @@ Next review: +1d / +3d / +7d / +21d
 
 ## Study notes already available
 
+- [**NR2F1 / COUP-TFI — cortical development, optic atrophy and adult axon regeneration**](notes/neurology/nr2f1.html) — gene/protein, genetic constraint, clinical phenotype, mitochondrial pathways, LRRK2 and adult repair evidence; active recall.
+
 - [**APOE — apolipoprotein E, lipid transport and Alzheimer’s disease**](notes/neurology/apoe.html) — gene and protein structure, isoform genetics, lipid trafficking, amyloid, tau, protective variants, therapeutic research and active recall.
 
 - [**PSEN1 / Presenilin 1 — γ-secretase, neurodevelopment and Alzheimer’s disease**](notes/neurology/psen1-presenilin.html) — catalytic structure, APP processivity, competing disease models, knockout interpretation and active recall.
